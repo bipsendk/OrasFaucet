@@ -1,0 +1,20 @@
+{
+  "domain": "oras_faucet",
+  "name": "Oras Faucet",
+  "config_flow": true,
+  "documentation": "https://github.com/your-user/ha-oras-faucet",
+  "bluetooth": [
+    {
+      "connectable": false,
+      "manufacturer_id": 305
+    },
+    {
+      "connectable": false,
+      "manufacturer_id": 2568
+    }
+  ],
+  "dependencies": ["bluetooth"],
+  "integration_type": "device",
+  "iot_class": "local_push",
+  "version": "0.1.0"
+}

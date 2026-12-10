@@ -1,0 +1,32 @@
+{
+  "config": {
+    "flow_title": "{name}",
+    "step": {
+      "bluetooth_confirm": {
+        "description": "Do you want to set up {name}?"
+      },
+      "user": {
+        "description": "Pick an Oras faucet that has advertised recently.",
+        "data": {
+          "address": "Device"
+        }
+      }
+    },
+    "abort": {
+      "address_updated": "This faucet was already configured; its Bluetooth address has been updated.",
+      "already_configured": "This faucet is already configured.",
+      "no_devices_found": "No supported Oras faucets were found. Make sure a Bluetooth adapter or proxy can hear the faucet advertise.",
+      "not_supported": "This device does not send a supported Oras advertisement."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "battery": {
+        "name": "Battery"
+      },
+      "serial": {
+        "name": "Serial number"
+      }
+    }
+  }
+}
